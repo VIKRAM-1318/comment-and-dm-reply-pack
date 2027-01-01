@@ -1,0 +1,6 @@
+# Fictional sample - invented bakery comment, not a real customer.
+platform: Instagram
+message: This is the worst service, still waiting for my cake order from Saturday and nobody replies. I want a refund!
+tone: friendly
+goal: move to DM
+fact: Weekend cake orders are ready for pickup from 9 am, and our support team replies within one business day.
